@@ -1,0 +1,421 @@
+{
+  "field_name": "Field A - Renukoot Test Plot",
+  "grid_shape": [
+    40,
+    60
+  ],
+  "summary": {
+    "mean_ndvi": 0.648,
+    "healthy_pct": 77.5,
+    "moderate_pct": 11.3,
+    "stressed_pct": 6.5,
+    "bare_pct": 4.7,
+    "worst_zones": [
+      {
+        "zone_id": "Z14",
+        "row": 2,
+        "col": 1,
+        "mean_ndvi": 0.4,
+        "min_ndvi": -0.096,
+        "max_ndvi": 0.772,
+        "status": "Moderate",
+        "status_code": 2,
+        "color": "#e0b03c",
+        "area_pct_stressed": 45.0
+      },
+      {
+        "zone_id": "Z17",
+        "row": 2,
+        "col": 4,
+        "mean_ndvi": 0.426,
+        "min_ndvi": -0.17,
+        "max_ndvi": 0.76,
+        "status": "Moderate",
+        "status_code": 2,
+        "color": "#e0b03c",
+        "area_pct_stressed": 46.0
+      },
+      {
+        "zone_id": "Z03",
+        "row": 0,
+        "col": 2,
+        "mean_ndvi": 0.434,
+        "min_ndvi": -0.667,
+        "max_ndvi": 0.76,
+        "status": "Moderate",
+        "status_code": 2,
+        "color": "#e0b03c",
+        "area_pct_stressed": 32.0
+      }
+    ],
+    "best_zones": [
+      {
+        "zone_id": "Z22",
+        "row": 3,
+        "col": 3,
+        "mean_ndvi": 0.75,
+        "min_ndvi": 0.726,
+        "max_ndvi": 0.765,
+        "status": "Healthy",
+        "status_code": 3,
+        "color": "#4caf50",
+        "area_pct_stressed": 0.0
+      },
+      {
+        "zone_id": "Z23",
+        "row": 3,
+        "col": 4,
+        "mean_ndvi": 0.749,
+        "min_ndvi": 0.732,
+        "max_ndvi": 0.763,
+        "status": "Healthy",
+        "status_code": 3,
+        "color": "#4caf50",
+        "area_pct_stressed": 0.0
+      },
+      {
+        "zone_id": "Z06",
+        "row": 0,
+        "col": 5,
+        "mean_ndvi": 0.748,
+        "min_ndvi": 0.715,
+        "max_ndvi": 0.771,
+        "status": "Healthy",
+        "status_code": 3,
+        "color": "#4caf50",
+        "area_pct_stressed": 0.0
+      }
+    ],
+    "total_zones": 24,
+    "zones_needing_scouting": 0
+  },
+  "zones": [
+    {
+      "zone_id": "Z01",
+      "row": 0,
+      "col": 0,
+      "mean_ndvi": 0.747,
+      "min_ndvi": 0.722,
+      "max_ndvi": 0.763,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z02",
+      "row": 0,
+      "col": 1,
+      "mean_ndvi": 0.471,
+      "min_ndvi": -0.624,
+      "max_ndvi": 0.76,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 32.0
+    },
+    {
+      "zone_id": "Z03",
+      "row": 0,
+      "col": 2,
+      "mean_ndvi": 0.434,
+      "min_ndvi": -0.667,
+      "max_ndvi": 0.76,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 32.0
+    },
+    {
+      "zone_id": "Z04",
+      "row": 0,
+      "col": 3,
+      "mean_ndvi": 0.444,
+      "min_ndvi": 0.07,
+      "max_ndvi": 0.737,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 37.0
+    },
+    {
+      "zone_id": "Z05",
+      "row": 0,
+      "col": 4,
+      "mean_ndvi": 0.736,
+      "min_ndvi": 0.612,
+      "max_ndvi": 0.771,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z06",
+      "row": 0,
+      "col": 5,
+      "mean_ndvi": 0.748,
+      "min_ndvi": 0.715,
+      "max_ndvi": 0.771,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z07",
+      "row": 1,
+      "col": 0,
+      "mean_ndvi": 0.748,
+      "min_ndvi": 0.631,
+      "max_ndvi": 0.78,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z08",
+      "row": 1,
+      "col": 1,
+      "mean_ndvi": 0.652,
+      "min_ndvi": -0.147,
+      "max_ndvi": 0.76,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 12.0
+    },
+    {
+      "zone_id": "Z09",
+      "row": 1,
+      "col": 2,
+      "mean_ndvi": 0.656,
+      "min_ndvi": -0.136,
+      "max_ndvi": 0.766,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 11.0
+    },
+    {
+      "zone_id": "Z10",
+      "row": 1,
+      "col": 3,
+      "mean_ndvi": 0.689,
+      "min_ndvi": 0.477,
+      "max_ndvi": 0.768,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z11",
+      "row": 1,
+      "col": 4,
+      "mean_ndvi": 0.594,
+      "min_ndvi": 0.114,
+      "max_ndvi": 0.777,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 19.0
+    },
+    {
+      "zone_id": "Z12",
+      "row": 1,
+      "col": 5,
+      "mean_ndvi": 0.736,
+      "min_ndvi": 0.512,
+      "max_ndvi": 0.771,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z13",
+      "row": 2,
+      "col": 0,
+      "mean_ndvi": 0.537,
+      "min_ndvi": -0.17,
+      "max_ndvi": 0.766,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 26.0
+    },
+    {
+      "zone_id": "Z14",
+      "row": 2,
+      "col": 1,
+      "mean_ndvi": 0.4,
+      "min_ndvi": -0.096,
+      "max_ndvi": 0.772,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 45.0
+    },
+    {
+      "zone_id": "Z15",
+      "row": 2,
+      "col": 2,
+      "mean_ndvi": 0.745,
+      "min_ndvi": 0.633,
+      "max_ndvi": 0.771,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z16",
+      "row": 2,
+      "col": 3,
+      "mean_ndvi": 0.734,
+      "min_ndvi": 0.545,
+      "max_ndvi": 0.769,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z17",
+      "row": 2,
+      "col": 4,
+      "mean_ndvi": 0.426,
+      "min_ndvi": -0.17,
+      "max_ndvi": 0.76,
+      "status": "Moderate",
+      "status_code": 2,
+      "color": "#e0b03c",
+      "area_pct_stressed": 46.0
+    },
+    {
+      "zone_id": "Z18",
+      "row": 2,
+      "col": 5,
+      "mean_ndvi": 0.723,
+      "min_ndvi": 0.465,
+      "max_ndvi": 0.763,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z19",
+      "row": 3,
+      "col": 0,
+      "mean_ndvi": 0.734,
+      "min_ndvi": 0.542,
+      "max_ndvi": 0.764,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z20",
+      "row": 3,
+      "col": 1,
+      "mean_ndvi": 0.723,
+      "min_ndvi": 0.518,
+      "max_ndvi": 0.764,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z21",
+      "row": 3,
+      "col": 2,
+      "mean_ndvi": 0.623,
+      "min_ndvi": 0.229,
+      "max_ndvi": 0.768,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 8.0
+    },
+    {
+      "zone_id": "Z22",
+      "row": 3,
+      "col": 3,
+      "mean_ndvi": 0.75,
+      "min_ndvi": 0.726,
+      "max_ndvi": 0.765,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z23",
+      "row": 3,
+      "col": 4,
+      "mean_ndvi": 0.749,
+      "min_ndvi": 0.732,
+      "max_ndvi": 0.763,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    },
+    {
+      "zone_id": "Z24",
+      "row": 3,
+      "col": 5,
+      "mean_ndvi": 0.747,
+      "min_ndvi": 0.725,
+      "max_ndvi": 0.774,
+      "status": "Healthy",
+      "status_code": 3,
+      "color": "#4caf50",
+      "area_pct_stressed": 0.0
+    }
+  ],
+  "flight_history": [
+    {
+      "flight_no": 1,
+      "date_offset_days": 0,
+      "mean_ndvi": 0.708,
+      "healthy_pct": 89.1
+    },
+    {
+      "flight_no": 2,
+      "date_offset_days": 7,
+      "mean_ndvi": 0.734,
+      "healthy_pct": 96.6
+    },
+    {
+      "flight_no": 3,
+      "date_offset_days": 14,
+      "mean_ndvi": 0.728,
+      "healthy_pct": 95.2
+    },
+    {
+      "flight_no": 4,
+      "date_offset_days": 21,
+      "mean_ndvi": 0.734,
+      "healthy_pct": 97.1
+    },
+    {
+      "flight_no": 5,
+      "date_offset_days": 28,
+      "mean_ndvi": 0.734,
+      "healthy_pct": 97.1
+    },
+    {
+      "flight_no": 6,
+      "date_offset_days": 35,
+      "mean_ndvi": 0.728,
+      "healthy_pct": 95.5
+    }
+  ],
+  "generated_note": "Sample/simulated data. Pipeline computes real NDVI from Red+NIR reflectance bands -- swap field_simulator.load_real_capture() for a georeferenced MicaSense/Pix4Dfields GeoTIFF export to run on real flight data."
+}

@@ -1,0 +1,5 @@
+numpy>=2.0
+matplotlib>=3.9
+
+# Optional — enables real drone GeoTIFF band loading in field_simulator.load_real_capture()
+# rasterio>=1.3
